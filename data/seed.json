@@ -1,0 +1,51 @@
+{
+  "farm": {
+    "name": "Nadi Kitchen Garden",
+    "location": "Practice plot, not a live farm feed",
+    "weekStart": "2027-03-01"
+  },
+  "forecast": [
+    { "day": "Mon", "date": "2027-03-01", "rainMm": 0, "note": "Clear" },
+    { "day": "Tue", "date": "2027-03-02", "rainMm": 0, "note": "Clear" },
+    { "day": "Wed", "date": "2027-03-03", "rainMm": 8, "note": "Light rain" },
+    { "day": "Thu", "date": "2027-03-04", "rainMm": 2, "note": "Cloudy" },
+    { "day": "Fri", "date": "2027-03-05", "rainMm": 0, "note": "Hot" },
+    { "day": "Sat", "date": "2027-03-06", "rainMm": 0, "note": "Hot" },
+    { "day": "Sun", "date": "2027-03-07", "rainMm": 12, "note": "Showers" }
+  ],
+  "plots": [
+    {
+      "id": "plot-tomato",
+      "name": "Tomato beds",
+      "crop": "Tomato",
+      "areaM2": 18,
+      "soil": "Loam",
+      "soilFactor": 1.0,
+      "cropMmPerDay": 5,
+      "lastWatered": "2027-02-28",
+      "sessions": []
+    },
+    {
+      "id": "plot-rice",
+      "name": "Rice nursery",
+      "crop": "Rice seedling",
+      "areaM2": 10,
+      "soil": "Clay",
+      "soilFactor": 0.7,
+      "cropMmPerDay": 6,
+      "lastWatered": "2027-02-28",
+      "sessions": []
+    },
+    {
+      "id": "plot-okra",
+      "name": "Okra row",
+      "crop": "Okra",
+      "areaM2": 12,
+      "soil": "Sandy",
+      "soilFactor": 1.25,
+      "cropMmPerDay": 4,
+      "lastWatered": "2027-02-27",
+      "sessions": []
+    }
+  ]
+}

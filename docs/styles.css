@@ -1,0 +1,65 @@
+:root {
+  --bg: #eef6ea;
+  --ink: #1b2a16;
+  --muted: #4d6246;
+  --panel: #ffffff;
+  --line: #c9dcc0;
+  --accent: #2f7d32;
+  --warn: #8a4b08;
+  --banner: #7a1f1f;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+.banner {
+  background: var(--banner);
+  color: white;
+  text-align: center;
+  padding: 10px 16px;
+  font-weight: 700;
+}
+header, main, footer {
+  width: min(1080px, calc(100% - 32px));
+  margin: 0 auto;
+}
+header { padding: 24px 0 8px; }
+.eyebrow { color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase; font-size: 12px; }
+.lede, .muted { color: var(--muted); }
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 16px 0;
+}
+.layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; }
+.plot-btn, button {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  cursor: pointer;
+}
+.plot-btn {
+  width: 100%;
+  text-align: left;
+  background: #f4faf1;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.plot-btn.active { outline: 2px solid var(--accent); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); }
+.done { color: var(--accent); font-weight: 700; }
+button.water { background: var(--accent); color: white; }
+footer { display: flex; gap: 12px; align-items: center; padding-bottom: 32px; color: var(--muted); }
+footer button { background: transparent; color: var(--ink); }
+@media (max-width: 800px) {
+  .layout { display: block; }
+  table { font-size: 14px; }
+}

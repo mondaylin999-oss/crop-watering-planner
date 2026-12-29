@@ -1,0 +1,13 @@
+{
+  "name": "hack-on-line-crop-watering-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PRACTICE BUILD, NOT A SUBMISSION. Crop Watering Planner for the Hack On-Line agriculture track.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
