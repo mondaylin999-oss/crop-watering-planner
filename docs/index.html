@@ -4,26 +4,41 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Crop Watering Planner · PRACTICE BUILD</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314281c'/%3E%3Cpath d='M32 10c8 12 18 20 18 30a18 18 0 1 1-36 0c0-10 10-18 18-30z' fill='%23d9773a'/%3E%3Cpath d='M24 38c2 6 8 10 14 10' fill='none' stroke='%23f4efe4' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="banner">PRACTICE BUILD, NOT A SUBMISSION · Hack On-Line agriculture track · code commits must start after kickoff 27 Feb 2027, 9:00 AM IST</div>
-    <header>
-      <p class="eyebrow">Hack On-Line practice · local demo</p>
-      <h1>Crop Watering Planner</h1>
-      <p class="lede">Plan litres from seeded crop, soil, and rainfall data. No weather API.</p>
-    </header>
-    <main>
-      <section class="panel" id="farm-panel"></section>
-      <section class="layout">
-        <aside class="panel" id="plot-panel"></aside>
-        <section class="panel" id="plan-panel"></section>
-      </section>
-    </main>
-    <footer>
-      <button type="button" id="reset-btn">Reset demo data</button>
-      <span>Practice only. Do not submit this build to Hack On-Line.</span>
-    </footer>
+    <div class="banner" role="status">PRACTICE BUILD, NOT A SUBMISSION · Hack On-Line agriculture track · code commits must start after kickoff 27 Feb 2027, 9:00 AM IST</div>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="48" height="48">
+            <path d="M24 6c7 10 15 16 15 24a15 15 0 1 1-30 0C9 22 17 16 24 6z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Hack On-Line practice · local demo</p>
+          <h1>Crop Watering Planner</h1>
+          <p class="lede">Plan litres from seeded crop, soil, and rainfall data. No weather API.</p>
+        </div>
+      </header>
+      <main>
+        <section class="panel farm-panel" id="farm-panel">
+          <p class="muted">Loading the practice garden…</p>
+        </section>
+        <section class="layout">
+          <aside class="panel plot-panel" id="plot-panel"></aside>
+          <section class="panel plan-panel" id="plan-panel"></section>
+        </section>
+      </main>
+      <footer>
+        <button type="button" id="reset-btn">Reset demo data</button>
+        <span>Practice only. Do not submit this build to Hack On-Line.</span>
+      </footer>
+    </div>
     <script src="./static-api.js"></script>
     <script src="./app.js"></script>
   </body>
